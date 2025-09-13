@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fancy RGB Color Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Fancy RGB Color Picker</h1>
+        
+        <div class="slider-container">
+            <label>R: <span id="rValue">255</span></label>
+            <input type="range" id="rSlider" min="0" max="255" value="255">
+        </div>
+
+        <div class="slider-container">
+            <label>G: <span id="gValue">255</span></label>
+            <input type="range" id="gSlider" min="0" max="255" value="255">
+        </div>
+
+        <div class="slider-container">
+            <label>B: <span id="bValue">255</span></label>
+            <input type="range" id="bSlider" min="0" max="255" value="255">
+        </div>
+
+        <div class="buttons">
+            <button id="copyBtn">Copy Color</button>
+            <button id="randomBtn">Random Color</button>
+        </div>
+
+        <div class="color-display" id="colorDisplay">rgb(255, 255, 255)</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
